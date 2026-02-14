@@ -1,0 +1,260 @@
+trial_name,patient_id,cohort,top_level,pathologyKey,pathology,age,gender,height,weight,BMI,laterality,clinicalDeficitSide,session,freq,n_samples,duration_sec,n_gait_events_left,n_gait_events_right,total_gait_events
+HS_11_1,HS_11,HS,healthy,HS,healthy subject,18.0,M,1.73,54.0,18.0,right,,1,100.0,2101,21.01,14,14,28
+HS_11_2,HS_11,HS,healthy,HS,healthy subject,18.0,M,1.73,54.0,18.0,right,,1,100.0,2184,21.84,14,14,28
+HS_11_3,HS_11,HS,healthy,HS,healthy subject,18.0,M,1.73,54.0,18.0,right,,1,100.0,2005,20.05,14,14,28
+HS_11_4,HS_11,HS,healthy,HS,healthy subject,18.0,M,1.73,54.0,18.0,right,,1,100.0,2117,21.17,12,14,26
+HS_11_5,HS_11,HS,healthy,HS,healthy subject,18.0,M,1.73,54.0,18.0,right,,1,100.0,1869,18.69,14,14,28
+HS_28_1,HS_28,HS,healthy,HS,healthy subject,19.0,M,1.84,67.0,19.8,right,,1,100.0,1797,17.97,13,12,25
+HS_28_2,HS_28,HS,healthy,HS,healthy subject,19.0,M,1.84,67.0,19.8,right,,1,100.0,1953,19.53,12,12,24
+HS_28_3,HS_28,HS,healthy,HS,healthy subject,19.0,M,1.84,67.0,19.8,right,,1,100.0,1725,17.25,13,12,25
+HS_28_4,HS_28,HS,healthy,HS,healthy subject,19.0,M,1.84,67.0,19.8,right,,1,100.0,1811,18.11,13,12,25
+HS_34_1,HS_34,HS,healthy,HS,healthy subject,18.0,M,1.77,65.0,20.7,right,,1,100.0,2081,20.81,15,14,29
+HS_34_2,HS_34,HS,healthy,HS,healthy subject,18.0,M,1.77,65.0,20.7,right,,1,100.0,2343,23.43,15,16,31
+HS_34_3,HS_34,HS,healthy,HS,healthy subject,18.0,M,1.77,65.0,20.7,right,,1,100.0,2398,23.98,15,15,30
+HS_34_4,HS_34,HS,healthy,HS,healthy subject,18.0,M,1.77,65.0,20.7,right,,1,100.0,2389,23.89,15,15,30
+HS_34_5,HS_34,HS,healthy,HS,healthy subject,18.0,M,1.77,65.0,20.7,right,,1,100.0,2381,23.81,15,15,30
+HS_36_1,HS_36,HS,healthy,HS,healthy subject,31.0,M,1.8,80.0,24.7,right,,1,100.0,2761,27.61,19,16,35
+HS_36_2,HS_36,HS,healthy,HS,healthy subject,31.0,M,1.8,80.0,24.7,right,,1,100.0,2650,26.5,17,16,33
+HS_36_3,HS_36,HS,healthy,HS,healthy subject,31.0,M,1.8,80.0,24.7,right,,1,100.0,2789,27.89,19,17,36
+HS_36_4,HS_36,HS,healthy,HS,healthy subject,31.0,M,1.8,80.0,24.7,right,,1,100.0,2685,26.85,18,18,36
+HS_36_5,HS_36,HS,healthy,HS,healthy subject,31.0,M,1.8,80.0,24.7,right,,1,100.0,2582,25.82,18,17,35
+HS_39_1,HS_39,HS,healthy,HS,healthy subject,73.0,F,1.55,72.0,30.0,right,,1,100.0,3309,33.09,21,22,43
+HS_39_2,HS_39,HS,healthy,HS,healthy subject,73.0,F,1.55,72.0,30.0,right,,1,100.0,2999,29.99,22,22,44
+HS_39_3,HS_39,HS,healthy,HS,healthy subject,73.0,F,1.55,72.0,30.0,right,,1,100.0,2856,28.56,22,22,44
+HS_39_4,HS_39,HS,healthy,HS,healthy subject,73.0,F,1.55,72.0,30.0,right,,1,100.0,2770,27.7,21,21,42
+HS_39_5,HS_39,HS,healthy,HS,healthy subject,73.0,F,1.55,72.0,30.0,right,,1,100.0,2792,27.92,21,21,42
+HS_51_1,HS_51,HS,healthy,HS,healthy subject,41.0,F,1.7,99.0,34.3,right,,1,100.0,2358,23.58,17,18,35
+HS_51_2,HS_51,HS,healthy,HS,healthy subject,41.0,F,1.7,99.0,34.3,right,,1,100.0,2207,22.07,17,17,34
+HS_51_3,HS_51,HS,healthy,HS,healthy subject,41.0,F,1.7,99.0,34.3,right,,1,100.0,2298,22.98,18,17,35
+HS_51_4,HS_51,HS,healthy,HS,healthy subject,41.0,F,1.7,99.0,34.3,right,,1,100.0,2134,21.34,15,16,31
+HS_53_1,HS_53,HS,healthy,HS,healthy subject,25.0,M,1.74,85.0,28.1,right,,1,100.0,2737,27.37,18,18,36
+HS_53_2,HS_53,HS,healthy,HS,healthy subject,25.0,M,1.74,85.0,28.1,right,,1,100.0,2788,27.88,18,16,34
+HS_53_3,HS_53,HS,healthy,HS,healthy subject,25.0,M,1.74,85.0,28.1,right,,1,100.0,2370,23.7,16,16,32
+HS_53_4,HS_53,HS,healthy,HS,healthy subject,25.0,M,1.74,85.0,28.1,right,,1,100.0,2606,26.06,17,17,34
+HS_53_5,HS_53,HS,healthy,HS,healthy subject,25.0,M,1.74,85.0,28.1,right,,1,100.0,2606,26.06,17,17,34
+HS_56_1,HS_56,HS,healthy,HS,healthy subject,35.0,M,1.78,70.0,22.1,right,,1,100.0,2426,24.26,14,14,28
+HS_56_2,HS_56,HS,healthy,HS,healthy subject,35.0,M,1.78,70.0,22.1,right,,1,100.0,2463,24.63,14,13,27
+HS_56_3,HS_56,HS,healthy,HS,healthy subject,35.0,M,1.78,70.0,22.1,right,,1,100.0,2678,26.78,14,14,28
+HS_56_4,HS_56,HS,healthy,HS,healthy subject,35.0,M,1.78,70.0,22.1,right,,1,100.0,2702,27.02,15,15,30
+HS_56_5,HS_56,HS,healthy,HS,healthy subject,35.0,M,1.78,70.0,22.1,right,,1,100.0,2570,25.7,15,15,30
+HS_59_1,HS_59,HS,healthy,HS,healthy subject,43.0,M,1.73,65.0,21.7,right,,1,100.0,2270,22.7,17,16,33
+HS_59_2,HS_59,HS,healthy,HS,healthy subject,43.0,M,1.73,65.0,21.7,right,,1,100.0,2052,20.52,16,15,31
+HS_59_3,HS_59,HS,healthy,HS,healthy subject,43.0,M,1.73,65.0,21.7,right,,1,100.0,2151,21.51,16,16,32
+HS_59_4,HS_59,HS,healthy,HS,healthy subject,43.0,M,1.73,65.0,21.7,right,,1,100.0,2044,20.44,16,16,32
+HS_59_5,HS_59,HS,healthy,HS,healthy subject,43.0,M,1.73,65.0,21.7,right,,1,100.0,2157,21.57,16,16,32
+HS_64_1,HS_64,HS,healthy,HS,healthy subject,63.0,M,1.73,72.0,24.1,right,,1,100.0,2361,23.61,15,15,30
+HS_64_2,HS_64,HS,healthy,HS,healthy subject,63.0,M,1.73,72.0,24.1,right,,1,100.0,2341,23.41,15,15,30
+HS_64_3,HS_64,HS,healthy,HS,healthy subject,63.0,M,1.73,72.0,24.1,right,,1,100.0,2535,25.35,16,15,31
+HS_64_4,HS_64,HS,healthy,HS,healthy subject,63.0,M,1.73,72.0,24.1,right,,1,100.0,2464,24.64,15,16,31
+HS_64_5,HS_64,HS,healthy,HS,healthy subject,63.0,M,1.73,72.0,24.1,right,,1,100.0,2418,24.18,15,15,30
+HS_7_1,HS_7,HS,healthy,HS,healthy subject,24.0,F,1.67,59.0,21.2,right,,1,100.0,2603,26.03,14,14,28
+HS_7_2,HS_7,HS,healthy,HS,healthy subject,24.0,F,1.67,59.0,21.2,right,,1,100.0,2554,25.54,13,13,26
+HS_7_3,HS_7,HS,healthy,HS,healthy subject,24.0,F,1.67,59.0,21.2,right,,1,100.0,2708,27.08,14,13,27
+HS_7_4,HS_7,HS,healthy,HS,healthy subject,24.0,F,1.67,59.0,21.2,right,,1,100.0,2667,26.67,14,13,27
+HS_7_5,HS_7,HS,healthy,HS,healthy subject,24.0,F,1.67,59.0,21.2,right,,1,100.0,2692,26.92,14,14,28
+HS_71_1,HS_71,HS,healthy,HS,healthy subject,25.0,M,1.75,104.0,34.0,right,,1,100.0,2209,22.09,12,12,24
+HS_71_2,HS_71,HS,healthy,HS,healthy subject,25.0,M,1.75,104.0,34.0,right,,1,100.0,2346,23.46,13,12,25
+HS_72_1,HS_72,HS,healthy,HS,healthy subject,18.0,M,1.74,58.0,19.2,right,,1,100.0,2007,20.07,13,13,26
+HS_72_2,HS_72,HS,healthy,HS,healthy subject,18.0,M,1.74,58.0,19.2,right,,1,100.0,1999,19.99,13,12,25
+HS_72_3,HS_72,HS,healthy,HS,healthy subject,18.0,M,1.74,58.0,19.2,right,,1,100.0,2042,20.42,13,12,25
+HS_72_4,HS_72,HS,healthy,HS,healthy subject,18.0,M,1.74,58.0,19.2,right,,1,100.0,2071,20.71,13,12,25
+HS_72_5,HS_72,HS,healthy,HS,healthy subject,18.0,M,1.74,58.0,19.2,right,,1,100.0,2007,20.07,13,13,26
+HS_8_1,HS_8,HS,healthy,HS,healthy subject,18.0,M,1.9,91.0,25.2,right,,1,100.0,2272,22.72,12,12,24
+HS_8_2,HS_8,HS,healthy,HS,healthy subject,18.0,M,1.9,91.0,25.2,right,,1,100.0,1905,19.05,12,11,23
+HS_8_3,HS_8,HS,healthy,HS,healthy subject,18.0,M,1.9,91.0,25.2,right,,1,100.0,1961,19.61,12,12,24
+HS_8_4,HS_8,HS,healthy,HS,healthy subject,18.0,M,1.9,91.0,25.2,right,,1,100.0,1983,19.83,13,12,25
+HS_8_5,HS_8,HS,healthy,HS,healthy subject,18.0,M,1.9,91.0,25.2,right,,1,100.0,1880,18.8,13,12,25
+HOA_13_1,HOA_13,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.7,60.0,20.8,right,left,1,100.0,4625,46.25,28,29,57
+HOA_13_2,HOA_13,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.7,60.0,20.8,right,left,1,100.0,3546,35.46,23,24,47
+HOA_13_3,HOA_13,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.7,60.0,20.8,right,left,2,100.0,2951,29.51,20,19,39
+HOA_13_4,HOA_13,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.7,60.0,20.8,right,left,2,100.0,2556,25.56,18,18,36
+HOA_13_5,HOA_13,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.7,60.0,20.8,right,left,3,100.0,2532,25.32,19,19,38
+HOA_13_6,HOA_13,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.7,60.0,20.8,right,left,3,100.0,2537,25.37,19,19,38
+HOA_13_7,HOA_13,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.7,60.0,20.8,right,left,3,100.0,2535,25.35,18,19,37
+HOA_13_8,HOA_13,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.7,60.0,20.8,right,left,3,100.0,2326,23.26,18,17,35
+HOA_2_1,HOA_2,HOA,ortho,HOA,hip osteoarthritis,36.0,M,1.77,85.0,27.1,right,right,1,100.0,2712,27.12,15,15,30
+HOA_2_2,HOA_2,HOA,ortho,HOA,hip osteoarthritis,36.0,M,1.77,85.0,27.1,right,right,1,100.0,2709,27.09,15,15,30
+HOA_3_1,HOA_3,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.5,74.0,32.9,right,right,1,100.0,3088,30.88,22,23,45
+HOA_3_2,HOA_3,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.5,74.0,32.9,right,right,1,100.0,3124,31.24,22,23,45
+HOA_3_3,HOA_3,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.5,74.0,32.9,right,right,2,100.0,3278,32.78,24,24,48
+HOA_3_4,HOA_3,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.5,74.0,32.9,right,right,2,100.0,2921,29.21,21,22,43
+HOA_3_5,HOA_3,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.5,74.0,32.9,right,right,2,100.0,2951,29.51,21,20,41
+HOA_3_6,HOA_3,HOA,ortho,HOA,hip osteoarthritis,65.0,F,1.5,74.0,32.9,right,right,2,100.0,3209,32.09,22,20,42
+HOA_9_1,HOA_9,HOA,ortho,HOA,hip osteoarthritis,73.0,M,1.68,88.0,31.2,right,left,1,100.0,3007,30.07,20,19,39
+HOA_9_2,HOA_9,HOA,ortho,HOA,hip osteoarthritis,73.0,M,1.68,88.0,31.2,right,left,1,100.0,2864,28.64,20,19,39
+HOA_9_3,HOA_9,HOA,ortho,HOA,hip osteoarthritis,73.0,M,1.68,88.0,31.2,right,left,1,100.0,2954,29.54,20,19,39
+HOA_9_4,HOA_9,HOA,ortho,HOA,hip osteoarthritis,73.0,M,1.68,88.0,31.2,right,left,1,100.0,2851,28.51,19,19,38
+HOA_9_5,HOA_9,HOA,ortho,HOA,hip osteoarthritis,73.0,M,1.68,88.0,31.2,right,left,1,100.0,2771,27.71,19,18,37
+KOA_12_1,KOA_12,KOA,ortho,KOA,knee osteoarthritis,89.0,F,1.65,65.0,23.9,right,left,1,100.0,3328,33.28,21,21,42
+KOA_12_2,KOA_12,KOA,ortho,KOA,knee osteoarthritis,89.0,F,1.65,65.0,23.9,right,left,1,100.0,3483,34.83,21,21,42
+KOA_12_3,KOA_12,KOA,ortho,KOA,knee osteoarthritis,89.0,F,1.65,65.0,23.9,right,left,1,100.0,3365,33.65,21,20,41
+KOA_12_4,KOA_12,KOA,ortho,KOA,knee osteoarthritis,89.0,F,1.65,65.0,23.9,right,left,1,100.0,3397,33.97,21,21,42
+KOA_12_5,KOA_12,KOA,ortho,KOA,knee osteoarthritis,89.0,F,1.65,65.0,23.9,right,left,1,100.0,3202,32.02,20,20,40
+KOA_13_1,KOA_13,KOA,ortho,KOA,knee osteoarthritis,66.0,F,1.63,88.0,33.1,left,left,1,100.0,3044,30.44,17,17,34
+KOA_13_2,KOA_13,KOA,ortho,KOA,knee osteoarthritis,66.0,F,1.63,88.0,33.1,left,left,1,100.0,3069,30.69,17,17,34
+KOA_13_3,KOA_13,KOA,ortho,KOA,knee osteoarthritis,66.0,F,1.63,88.0,33.1,left,left,2,100.0,2569,25.69,17,17,34
+KOA_13_4,KOA_13,KOA,ortho,KOA,knee osteoarthritis,66.0,F,1.63,88.0,33.1,left,left,2,100.0,2495,24.95,16,15,31
+KOA_13_5,KOA_13,KOA,ortho,KOA,knee osteoarthritis,66.0,F,1.63,88.0,33.1,left,left,2,100.0,2559,25.59,17,16,33
+KOA_13_6,KOA_13,KOA,ortho,KOA,knee osteoarthritis,66.0,F,1.63,88.0,33.1,left,left,2,100.0,2549,25.49,16,16,32
+KOA_13_7,KOA_13,KOA,ortho,KOA,knee osteoarthritis,66.0,F,1.63,88.0,33.1,left,left,2,100.0,2667,26.67,16,15,31
+KOA_15_1,KOA_15,KOA,ortho,KOA,knee osteoarthritis,75.0,F,1.76,75.0,24.2,right,left,1,100.0,2544,25.44,16,15,31
+KOA_15_2,KOA_15,KOA,ortho,KOA,knee osteoarthritis,75.0,F,1.76,75.0,24.2,right,left,1,100.0,3030,30.3,15,16,31
+KOA_2_1,KOA_2,KOA,ortho,KOA,knee osteoarthritis,43.0,M,1.85,116.0,33.9,right,right,1,100.0,2484,24.84,13,13,26
+KOA_2_2,KOA_2,KOA,ortho,KOA,knee osteoarthritis,43.0,M,1.85,116.0,33.9,right,right,1,100.0,2430,24.3,12,13,25
+KOA_2_3,KOA_2,KOA,ortho,KOA,knee osteoarthritis,43.0,M,1.85,116.0,33.9,right,right,1,100.0,2393,23.93,12,13,25
+KOA_2_4,KOA_2,KOA,ortho,KOA,knee osteoarthritis,43.0,M,1.85,116.0,33.9,right,right,1,100.0,2579,25.79,12,13,25
+KOA_8_1,KOA_8,KOA,ortho,KOA,knee osteoarthritis,83.0,F,1.7,105.0,36.3,right,left,1,100.0,4011,40.11,19,21,40
+KOA_8_2,KOA_8,KOA,ortho,KOA,knee osteoarthritis,83.0,F,1.7,105.0,36.3,right,left,1,100.0,3459,34.59,17,19,36
+CIPN_1_1,CIPN_1,CIPN,neuro,CIPN,toxic peripheral neuropathy,70.0,F,1.65,72.0,26.4,right,,1,100.0,4013,40.13,23,24,47
+CIPN_1_2,CIPN_1,CIPN,neuro,CIPN,toxic peripheral neuropathy,70.0,F,1.65,72.0,26.4,right,,1,100.0,3890,38.9,24,24,48
+CIPN_1_3,CIPN_1,CIPN,neuro,CIPN,toxic peripheral neuropathy,70.0,F,1.65,72.0,26.4,right,,1,100.0,3825,38.25,22,22,44
+CIPN_1_4,CIPN_1,CIPN,neuro,CIPN,toxic peripheral neuropathy,70.0,F,1.65,72.0,26.4,right,,1,100.0,4093,40.93,24,24,48
+CIPN_1_5,CIPN_1,CIPN,neuro,CIPN,toxic peripheral neuropathy,70.0,F,1.65,72.0,26.4,right,,1,100.0,4271,42.71,23,24,47
+CIPN_11_1,CIPN_11,CIPN,neuro,CIPN,toxic peripheral neuropathy,48.0,F,1.63,67.0,25.2,right,,1,100.0,2867,28.67,19,18,37
+CIPN_11_2,CIPN_11,CIPN,neuro,CIPN,toxic peripheral neuropathy,48.0,F,1.63,67.0,25.2,right,,1,100.0,3049,30.49,18,18,36
+CIPN_11_3,CIPN_11,CIPN,neuro,CIPN,toxic peripheral neuropathy,48.0,F,1.63,67.0,25.2,right,,1,100.0,2805,28.05,19,19,38
+CIPN_11_4,CIPN_11,CIPN,neuro,CIPN,toxic peripheral neuropathy,48.0,F,1.63,67.0,25.2,right,,1,100.0,2895,28.95,18,19,37
+CIPN_11_5,CIPN_11,CIPN,neuro,CIPN,toxic peripheral neuropathy,48.0,F,1.63,67.0,25.2,right,,1,100.0,2959,29.59,18,19,37
+CIPN_15_1,CIPN_15,CIPN,neuro,CIPN,toxic peripheral neuropathy,60.0,M,1.87,90.0,25.7,,,1,100.0,2253,22.53,16,15,31
+CIPN_15_2,CIPN_15,CIPN,neuro,CIPN,toxic peripheral neuropathy,60.0,M,1.87,90.0,25.7,,,1,100.0,2187,21.87,15,16,31
+CIPN_15_3,CIPN_15,CIPN,neuro,CIPN,toxic peripheral neuropathy,60.0,M,1.87,90.0,25.7,,,1,100.0,2240,22.4,16,14,30
+CIPN_15_4,CIPN_15,CIPN,neuro,CIPN,toxic peripheral neuropathy,60.0,M,1.87,90.0,25.7,,,1,100.0,2082,20.82,15,15,30
+CIPN_15_5,CIPN_15,CIPN,neuro,CIPN,toxic peripheral neuropathy,60.0,M,1.87,90.0,25.7,,,1,100.0,2291,22.91,15,15,30
+CIPN_16_1,CIPN_16,CIPN,neuro,CIPN,toxic peripheral neuropathy,66.0,M,1.81,84.0,25.6,right,,1,100.0,3337,33.37,20,20,40
+CIPN_16_2,CIPN_16,CIPN,neuro,CIPN,toxic peripheral neuropathy,66.0,M,1.81,84.0,25.6,right,,1,100.0,2976,29.76,18,19,37
+CIPN_16_3,CIPN_16,CIPN,neuro,CIPN,toxic peripheral neuropathy,66.0,M,1.81,84.0,25.6,right,,1,100.0,3001,30.01,18,18,36
+CIPN_16_4,CIPN_16,CIPN,neuro,CIPN,toxic peripheral neuropathy,66.0,M,1.81,84.0,25.6,right,,1,100.0,3002,30.02,18,19,37
+CIPN_16_5,CIPN_16,CIPN,neuro,CIPN,toxic peripheral neuropathy,66.0,M,1.81,84.0,25.6,right,,1,100.0,3199,31.99,19,20,39
+CIPN_17_1,CIPN_17,CIPN,neuro,CIPN,toxic peripheral neuropathy,75.0,F,1.62,43.0,16.4,right,,1,100.0,6029,60.29,28,28,56
+CIPN_17_2,CIPN_17,CIPN,neuro,CIPN,toxic peripheral neuropathy,75.0,F,1.62,43.0,16.4,right,,1,100.0,5304,53.04,28,28,56
+CIPN_17_3,CIPN_17,CIPN,neuro,CIPN,toxic peripheral neuropathy,75.0,F,1.62,43.0,16.4,right,,1,100.0,5801,58.01,30,29,59
+CIPN_17_4,CIPN_17,CIPN,neuro,CIPN,toxic peripheral neuropathy,75.0,F,1.62,43.0,16.4,right,,1,100.0,5382,53.82,28,28,56
+CIPN_17_5,CIPN_17,CIPN,neuro,CIPN,toxic peripheral neuropathy,75.0,F,1.62,43.0,16.4,right,,1,100.0,5229,52.29,28,27,55
+CIPN_19_1,CIPN_19,CIPN,neuro,CIPN,toxic peripheral neuropathy,80.0,M,1.8,90.0,27.8,right,,1,100.0,2631,26.31,19,19,38
+CIPN_19_2,CIPN_19,CIPN,neuro,CIPN,toxic peripheral neuropathy,80.0,M,1.8,90.0,27.8,right,,1,100.0,2650,26.5,18,19,37
+CIPN_19_3,CIPN_19,CIPN,neuro,CIPN,toxic peripheral neuropathy,80.0,M,1.8,90.0,27.8,right,,1,100.0,2486,24.86,18,17,35
+CIPN_19_4,CIPN_19,CIPN,neuro,CIPN,toxic peripheral neuropathy,80.0,M,1.8,90.0,27.8,right,,1,100.0,2214,22.14,17,17,34
+CIPN_19_5,CIPN_19,CIPN,neuro,CIPN,toxic peripheral neuropathy,80.0,M,1.8,90.0,27.8,right,,1,100.0,2243,22.43,17,17,34
+CIPN_2_1,CIPN_2,CIPN,neuro,CIPN,toxic peripheral neuropathy,65.0,F,1.71,55.0,18.8,right,,1,100.0,2876,28.76,18,17,35
+CIPN_2_2,CIPN_2,CIPN,neuro,CIPN,toxic peripheral neuropathy,65.0,F,1.71,55.0,18.8,right,,1,100.0,2427,24.27,16,16,32
+CIPN_2_3,CIPN_2,CIPN,neuro,CIPN,toxic peripheral neuropathy,65.0,F,1.71,55.0,18.8,right,,1,100.0,2531,25.31,16,16,32
+CIPN_2_4,CIPN_2,CIPN,neuro,CIPN,toxic peripheral neuropathy,65.0,F,1.71,55.0,18.8,right,,1,100.0,2476,24.76,15,15,30
+CIPN_2_5,CIPN_2,CIPN,neuro,CIPN,toxic peripheral neuropathy,65.0,F,1.71,55.0,18.8,right,,1,100.0,2573,25.73,16,17,33
+CIPN_4_1,CIPN_4,CIPN,neuro,CIPN,toxic peripheral neuropathy,53.0,M,1.85,90.0,26.3,right,,1,100.0,2060,20.6,15,15,30
+CIPN_4_2,CIPN_4,CIPN,neuro,CIPN,toxic peripheral neuropathy,53.0,M,1.85,90.0,26.3,right,,1,100.0,1994,19.94,16,15,31
+CIPN_4_3,CIPN_4,CIPN,neuro,CIPN,toxic peripheral neuropathy,53.0,M,1.85,90.0,26.3,right,,1,100.0,1956,19.56,16,15,31
+CIPN_4_4,CIPN_4,CIPN,neuro,CIPN,toxic peripheral neuropathy,53.0,M,1.85,90.0,26.3,right,,1,100.0,1990,19.9,16,15,31
+CIPN_4_5,CIPN_4,CIPN,neuro,CIPN,toxic peripheral neuropathy,53.0,M,1.85,90.0,26.3,right,,1,100.0,2096,20.96,16,15,31
+CVA_21_1,CVA_21,CVA,neuro,CVA,cerebrovascular accident,62.0,M,1.8,125.0,38.6,right,right,1,100.0,3502,35.02,23,23,46
+CVA_21_2,CVA_21,CVA,neuro,CVA,cerebrovascular accident,62.0,M,1.8,125.0,38.6,right,right,1,100.0,3455,34.55,23,23,46
+CVA_22_1,CVA_22,CVA,neuro,CVA,cerebrovascular accident,52.0,M,1.6,69.0,27.0,right,left,1,100.0,8951,89.51,39,41,80
+CVA_22_2,CVA_22,CVA,neuro,CVA,cerebrovascular accident,52.0,M,1.6,69.0,27.0,right,left,1,100.0,8402,84.02,39,40,79
+CVA_25_1,CVA_25,CVA,neuro,CVA,cerebrovascular accident,68.0,M,1.78,87.0,27.5,right,left,1,100.0,3871,38.71,21,21,42
+CVA_25_2,CVA_25,CVA,neuro,CVA,cerebrovascular accident,68.0,M,1.78,87.0,27.5,right,left,1,100.0,4058,40.58,22,21,43
+CVA_32_1,CVA_32,CVA,neuro,CVA,cerebrovascular accident,63.0,F,1.72,72.0,24.3,right,left,1,100.0,4238,42.38,25,24,49
+CVA_32_2,CVA_32,CVA,neuro,CVA,cerebrovascular accident,63.0,F,1.72,72.0,24.3,right,left,1,100.0,3832,38.32,24,23,47
+CVA_34_1,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,1,100.0,3264,32.64,20,20,40
+CVA_34_10,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,2,100.0,3227,32.27,22,21,43
+CVA_34_11,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,2,100.0,3002,30.02,21,20,41
+CVA_34_12,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,2,100.0,2957,29.57,20,19,39
+CVA_34_13,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,3,100.0,3070,30.7,20,20,40
+CVA_34_14,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,3,100.0,2850,28.5,19,19,38
+CVA_34_15,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,3,100.0,2693,26.93,19,19,38
+CVA_34_16,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,3,100.0,2904,29.04,19,19,38
+CVA_34_2,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,1,100.0,3141,31.41,21,20,41
+CVA_34_3,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,1,100.0,3225,32.25,21,21,42
+CVA_34_4,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,1,100.0,3219,32.19,21,21,42
+CVA_34_5,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,1,100.0,2988,29.88,20,20,40
+CVA_34_6,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,1,100.0,3125,31.25,21,21,42
+CVA_34_7,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,1,100.0,2948,29.48,20,20,40
+CVA_34_8,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,1,100.0,3079,30.79,21,21,42
+CVA_34_9,CVA_34,CVA,neuro,CVA,cerebrovascular accident,63.0,M,1.64,97.0,36.1,right,right,2,100.0,3055,30.55,21,20,41
+CVA_49_1,CVA_49,CVA,neuro,CVA,cerebrovascular accident,50.0,M,1.78,82.0,25.9,right,right,1,100.0,3074,30.74,20,19,39
+CVA_49_2,CVA_49,CVA,neuro,CVA,cerebrovascular accident,50.0,M,1.78,82.0,25.9,right,right,1,100.0,2652,26.52,18,17,35
+PD_11_1,PD_11,PD,neuro,PD,parkinson disease,67.0,M,1.7,75.8,26.2,right,left,1,100.0,2068,20.68,16,15,31
+PD_11_2,PD_11,PD,neuro,PD,parkinson disease,67.0,M,1.7,75.8,26.2,right,left,1,100.0,1880,18.8,14,16,30
+PD_11_3,PD_11,PD,neuro,PD,parkinson disease,67.0,M,1.7,75.8,26.2,right,left,1,100.0,1903,19.03,15,15,30
+PD_11_4,PD_11,PD,neuro,PD,parkinson disease,67.0,M,1.7,75.8,26.2,right,left,1,100.0,1858,18.58,15,16,31
+PD_11_5,PD_11,PD,neuro,PD,parkinson disease,67.0,M,1.7,75.8,26.2,right,left,1,100.0,1740,17.4,15,16,31
+PD_12_1,PD_12,PD,neuro,PD,parkinson disease,65.0,F,1.73,64.0,21.4,right,left,1,100.0,3689,36.89,24,24,48
+PD_12_2,PD_12,PD,neuro,PD,parkinson disease,65.0,F,1.73,64.0,21.4,right,left,1,100.0,2996,29.96,21,22,43
+PD_12_3,PD_12,PD,neuro,PD,parkinson disease,65.0,F,1.73,64.0,21.4,right,left,1,100.0,2957,29.57,21,21,42
+PD_12_4,PD_12,PD,neuro,PD,parkinson disease,65.0,F,1.73,64.0,21.4,right,left,1,100.0,3002,30.02,22,21,43
+PD_12_5,PD_12,PD,neuro,PD,parkinson disease,65.0,F,1.73,64.0,21.4,right,left,1,100.0,3027,30.27,22,23,45
+PD_13_1,PD_13,PD,neuro,PD,parkinson disease,71.0,M,1.85,90.0,26.3,right,,1,100.0,2293,22.93,16,17,33
+PD_13_2,PD_13,PD,neuro,PD,parkinson disease,71.0,M,1.85,90.0,26.3,right,,1,100.0,2273,22.73,16,17,33
+PD_13_3,PD_13,PD,neuro,PD,parkinson disease,71.0,M,1.85,90.0,26.3,right,,1,100.0,2250,22.5,17,17,34
+PD_13_4,PD_13,PD,neuro,PD,parkinson disease,71.0,M,1.85,90.0,26.3,right,,1,100.0,2255,22.55,15,16,31
+PD_13_5,PD_13,PD,neuro,PD,parkinson disease,71.0,M,1.85,90.0,26.3,right,,1,100.0,2045,20.45,15,15,30
+PD_20_1,PD_20,PD,neuro,PD,parkinson disease,79.0,M,1.7,60.0,20.8,right,left,1,100.0,3737,37.37,22,22,44
+PD_20_10,PD_20,PD,neuro,PD,parkinson disease,80.0,M,1.7,52.0,18.0,right,left,2,100.0,1884,18.84,17,17,34
+PD_20_2,PD_20,PD,neuro,PD,parkinson disease,79.0,M,1.7,60.0,20.8,right,left,1,100.0,3639,36.39,21,21,42
+PD_20_3,PD_20,PD,neuro,PD,parkinson disease,79.0,M,1.7,60.0,20.8,right,left,1,100.0,3600,36.0,22,21,43
+PD_20_4,PD_20,PD,neuro,PD,parkinson disease,79.0,M,1.7,60.0,20.8,right,left,1,100.0,3033,30.33,18,19,37
+PD_20_5,PD_20,PD,neuro,PD,parkinson disease,79.0,M,1.7,60.0,20.8,right,left,1,100.0,3093,30.93,18,19,37
+PD_20_6,PD_20,PD,neuro,PD,parkinson disease,80.0,M,1.7,52.0,18.0,right,left,2,100.0,2374,23.74,21,19,40
+PD_20_7,PD_20,PD,neuro,PD,parkinson disease,80.0,M,1.7,52.0,18.0,right,left,2,100.0,2322,23.22,18,18,36
+PD_20_8,PD_20,PD,neuro,PD,parkinson disease,80.0,M,1.7,52.0,18.0,right,left,2,100.0,2102,21.02,18,18,36
+PD_20_9,PD_20,PD,neuro,PD,parkinson disease,80.0,M,1.7,52.0,18.0,right,left,2,100.0,1947,19.47,17,16,33
+PD_21_1,PD_21,PD,neuro,PD,parkinson disease,85.0,M,1.8,80.0,24.7,right,,1,100.0,3345,33.45,28,29,57
+PD_21_2,PD_21,PD,neuro,PD,parkinson disease,85.0,M,1.8,80.0,24.7,right,,1,100.0,3012,30.12,26,27,53
+PD_21_3,PD_21,PD,neuro,PD,parkinson disease,85.0,M,1.8,80.0,24.7,right,,1,100.0,3161,31.61,26,27,53
+PD_21_4,PD_21,PD,neuro,PD,parkinson disease,85.0,M,1.8,80.0,24.7,right,,1,100.0,3075,30.75,25,27,52
+PD_21_5,PD_21,PD,neuro,PD,parkinson disease,85.0,M,1.8,80.0,24.7,right,,1,100.0,3259,32.59,27,28,55
+PD_6_1,PD_6,PD,neuro,PD,parkinson disease,87.0,M,1.7,64.0,22.1,right,,1,100.0,4571,45.71,37,36,73
+PD_6_2,PD_6,PD,neuro,PD,parkinson disease,87.0,M,1.7,64.0,22.1,right,,1,100.0,3939,39.39,33,33,66
+PD_6_3,PD_6,PD,neuro,PD,parkinson disease,87.0,M,1.7,64.0,22.1,right,,1,100.0,3495,34.95,30,30,60
+PD_6_4,PD_6,PD,neuro,PD,parkinson disease,87.0,M,1.7,64.0,22.1,right,,1,100.0,3698,36.98,30,29,59
+PD_6_5,PD_6,PD,neuro,PD,parkinson disease,87.0,M,1.7,64.0,22.1,right,,1,100.0,3807,38.07,30,30,60
+PD_8_1,PD_8,PD,neuro,PD,parkinson disease,70.0,M,1.81,81.0,24.7,right,right,1,100.0,2238,22.38,17,17,34
+PD_8_2,PD_8,PD,neuro,PD,parkinson disease,70.0,M,1.81,81.0,24.7,right,right,1,100.0,2132,21.32,15,16,31
+PD_8_3,PD_8,PD,neuro,PD,parkinson disease,70.0,M,1.81,81.0,24.7,right,right,1,100.0,2169,21.69,16,16,32
+PD_8_4,PD_8,PD,neuro,PD,parkinson disease,70.0,M,1.81,81.0,24.7,right,right,1,100.0,2101,21.01,16,16,32
+PD_8_5,PD_8,PD,neuro,PD,parkinson disease,70.0,M,1.81,81.0,24.7,right,right,1,100.0,2305,23.05,16,16,32
+RIL_15_1,RIL_15,RIL,neuro,RIL,radiation-induced leukoencephalopathy,64.0,F,1.75,61.0,19.9,right,,1,100.0,2507,25.07,16,17,33
+RIL_15_2,RIL_15,RIL,neuro,RIL,radiation-induced leukoencephalopathy,64.0,F,1.75,61.0,19.9,right,,1,100.0,2307,23.07,16,17,33
+RIL_15_3,RIL_15,RIL,neuro,RIL,radiation-induced leukoencephalopathy,64.0,F,1.75,61.0,19.9,right,,1,100.0,2323,23.23,15,16,31
+RIL_15_4,RIL_15,RIL,neuro,RIL,radiation-induced leukoencephalopathy,64.0,F,1.75,61.0,19.9,right,,1,100.0,2310,23.1,15,16,31
+RIL_15_5,RIL_15,RIL,neuro,RIL,radiation-induced leukoencephalopathy,64.0,F,1.75,61.0,19.9,right,,1,100.0,2547,25.47,16,17,33
+RIL_19_1,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,65.0,21.2,right,,1,100.0,3953,39.53,23,23,46
+RIL_19_10,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,70.0,22.9,right,,2,100.0,3606,36.06,24,22,46
+RIL_19_2,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,65.0,21.2,right,,1,100.0,3696,36.96,23,22,45
+RIL_19_3,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,65.0,21.2,right,,1,100.0,3590,35.9,20,23,43
+RIL_19_4,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,65.0,21.2,right,,1,100.0,3566,35.66,21,22,43
+RIL_19_5,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,65.0,21.2,right,,1,100.0,3470,34.7,22,22,44
+RIL_19_6,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,70.0,22.9,right,,2,100.0,3756,37.56,24,23,47
+RIL_19_7,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,70.0,22.9,right,,2,100.0,3815,38.15,24,24,48
+RIL_19_8,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,70.0,22.9,right,,2,100.0,3546,35.46,23,22,45
+RIL_19_9,RIL_19,RIL,neuro,RIL,radiation-induced leukoencephalopathy,66.0,M,1.75,70.0,22.9,right,,2,100.0,3600,36.0,23,23,46
+RIL_20_1,RIL_20,RIL,neuro,RIL,radiation-induced leukoencephalopathy,67.0,M,1.68,70.4,24.9,right,,1,100.0,2517,25.17,18,18,36
+RIL_20_2,RIL_20,RIL,neuro,RIL,radiation-induced leukoencephalopathy,67.0,M,1.68,70.4,24.9,right,,1,100.0,2566,25.66,18,18,36
+RIL_20_3,RIL_20,RIL,neuro,RIL,radiation-induced leukoencephalopathy,67.0,M,1.68,70.4,24.9,right,,1,100.0,2444,24.44,17,18,35
+RIL_20_4,RIL_20,RIL,neuro,RIL,radiation-induced leukoencephalopathy,67.0,M,1.68,70.4,24.9,right,,1,100.0,2377,23.77,17,18,35
+RIL_20_5,RIL_20,RIL,neuro,RIL,radiation-induced leukoencephalopathy,67.0,M,1.68,70.4,24.9,right,,1,100.0,2486,24.86,18,19,37
+RIL_3_1,RIL_3,RIL,neuro,RIL,radiation-induced leukoencephalopathy,22.0,M,1.7,72.3,25.0,right,,1,100.0,2283,22.83,18,18,36
+RIL_3_2,RIL_3,RIL,neuro,RIL,radiation-induced leukoencephalopathy,22.0,M,1.7,72.3,25.0,right,,1,100.0,2155,21.55,18,17,35
+RIL_3_3,RIL_3,RIL,neuro,RIL,radiation-induced leukoencephalopathy,22.0,M,1.7,72.3,25.0,right,,1,100.0,2101,21.01,17,17,34
+RIL_3_4,RIL_3,RIL,neuro,RIL,radiation-induced leukoencephalopathy,22.0,M,1.7,72.3,25.0,right,,1,100.0,2186,21.86,17,18,35
+RIL_3_5,RIL_3,RIL,neuro,RIL,radiation-induced leukoencephalopathy,22.0,M,1.7,72.3,25.0,right,,1,100.0,2210,22.1,18,17,35
+RIL_36_1,RIL_36,RIL,neuro,RIL,radiation-induced leukoencephalopathy,54.0,M,1.73,61.0,20.4,right,,1,100.0,3571,35.71,19,20,39
+RIL_36_2,RIL_36,RIL,neuro,RIL,radiation-induced leukoencephalopathy,54.0,M,1.73,61.0,20.4,right,,1,100.0,3371,33.71,18,19,37
+RIL_36_3,RIL_36,RIL,neuro,RIL,radiation-induced leukoencephalopathy,54.0,M,1.73,61.0,20.4,right,,1,100.0,3167,31.67,16,17,33
+RIL_36_4,RIL_36,RIL,neuro,RIL,radiation-induced leukoencephalopathy,54.0,M,1.73,61.0,20.4,right,,1,100.0,3150,31.5,17,17,34
+RIL_36_5,RIL_36,RIL,neuro,RIL,radiation-induced leukoencephalopathy,54.0,M,1.73,61.0,20.4,right,,1,100.0,3369,33.69,16,18,34
+RIL_42_1,RIL_42,RIL,neuro,RIL,radiation-induced leukoencephalopathy,65.0,F,1.6,70.0,27.3,left,,1,100.0,14123,141.23,68,76,144
+RIL_42_2,RIL_42,RIL,neuro,RIL,radiation-induced leukoencephalopathy,65.0,F,1.6,70.0,27.3,left,,1,100.0,14373,143.73,73,77,150
+RIL_44_1,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,1,100.0,3733,37.33,22,24,46
+RIL_44_10,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,2,100.0,3652,36.52,27,27,54
+RIL_44_2,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,1,100.0,3542,35.42,22,23,45
+RIL_44_3,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,1,100.0,3477,34.77,22,22,44
+RIL_44_4,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,1,100.0,3016,30.16,23,23,46
+RIL_44_5,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,1,100.0,3354,33.54,22,23,45
+RIL_44_6,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,2,100.0,3819,38.19,27,27,54
+RIL_44_7,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,2,100.0,3667,36.67,26,28,54
+RIL_44_8,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,2,100.0,3493,34.93,28,27,55
+RIL_44_9,RIL_44,RIL,neuro,RIL,radiation-induced leukoencephalopathy,62.0,M,1.88,130.0,36.8,,,2,100.0,3499,34.99,26,25,51
+RIL_51_1,RIL_51,RIL,neuro,RIL,radiation-induced leukoencephalopathy,73.0,M,1.83,85.7,25.6,right,,1,100.0,3453,34.53,21,22,43
+RIL_51_2,RIL_51,RIL,neuro,RIL,radiation-induced leukoencephalopathy,73.0,M,1.83,85.7,25.6,right,,1,100.0,3411,34.11,22,22,44
+RIL_51_3,RIL_51,RIL,neuro,RIL,radiation-induced leukoencephalopathy,73.0,M,1.83,85.7,25.6,right,,1,100.0,3830,38.3,26,27,53
+RIL_51_4,RIL_51,RIL,neuro,RIL,radiation-induced leukoencephalopathy,73.0,M,1.83,85.7,25.6,right,,1,100.0,3271,32.71,21,22,43
+RIL_51_5,RIL_51,RIL,neuro,RIL,radiation-induced leukoencephalopathy,73.0,M,1.83,85.7,25.6,right,,1,100.0,3341,33.41,24,25,49
